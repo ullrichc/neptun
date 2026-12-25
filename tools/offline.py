@@ -24,7 +24,7 @@ def add(name, data=None):
 
 
 def build():
-    for name in ('README.md','Neptun.html','neptun/dist/lizenzen.txt',
+    for name in ('README.md','Neptun.html','neptun/LICENSE','neptun/DATA-CREDITS.txt','neptun/dist/lizenzen.txt',
                  'Literatur/Neptun-Literatur.html','Literatur/README.md',
                  'Literatur/Forschungsstand.md','Literatur/Research.md',
                  'Literatur/werkzeuge/pruefen.py'):

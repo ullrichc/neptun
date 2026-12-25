@@ -203,6 +203,10 @@
 #ax-menu .ax-study small{display:block;color:var(--quiet);font-size:12px;font-weight:450}
 .ax-cite{padding:10px 0;border-top:1px solid #9db1df2b}
 #ax-menu a{font-size:13px;font-weight:650}
+#ax-menu .ax-code{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin:-6px 0 12px;padding-bottom:9px;border-bottom:1px solid #aebfe72e}
+#ax-menu .ax-code a{display:inline-flex;align-items:center;min-height:32px;text-decoration:none}
+#ax-menu .ax-code a:is(:hover,:focus-visible){text-decoration:underline}
+#ax-menu .ax-code span{color:#b9c9de;font-size:12px}
 #ax-menu .ax-cite p{margin:5px 0}
 @media(min-width:1660px) and (min-height:876px){
  #ax{--pane:clamp(370px,23vw,514px)}

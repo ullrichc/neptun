@@ -433,7 +433,11 @@ export function menu(a){
   const item=(id,title,sub)=>`<button class="ax-study" data-a="archive-${id}"><span><strong>${title}</strong><small>${sub}</small></span>${icon('arrow',18)}</button>`;
   let content='';
   if(m==='settings'){
-    content=`<div class="ax-field">${l('Farbe','Colour')}
+    content=`<div class="ax-code">
+      ${link('https://github.com/ullrichc/neptun',l('Quellcode auf GitHub','Source code on GitHub'))}
+      <span>Apache 2.0</span>
+    </div>
+    <div class="ax-field">${l('Farbe','Colour')}
       ${choose('mode',l('Farbe','Colour'),[[1,l('Naturnah','Natural')],[0,l('Kontrast','Contrast')],[2,l('Falschfarbe','False colour')],[3,l('Windkarte','Wind map')]],t.mode)}</div>
       <p>${l('„Naturnah“ zeigt die blassen Farben im sichtbaren Licht. Mit „Kontrast“ erkennst du feine Wolkenbänder leichter.','Natural approximates the pale colours seen by the human eye. Contrast makes faint cloud bands easier to see.')}</p>
       ${label(l('Farbton','Hue'),'hue',-180,180)}${label(l('Sättigung','Saturation'),'saturation',0,200)}${label(l('Helligkeit','Brightness'),'light',30,170)}

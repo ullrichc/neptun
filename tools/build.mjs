@@ -14,7 +14,19 @@ const fonts=[
 const txt=p=>readFile(p,'utf8');
 const css=await txt('src/styles.css')+'\n'+await txt('src/archive.css')+'\n'+await txt('src/atlas.css')+'\n'+await txt('src/journal.css')+'\n'+await txt('src/explore.css')+'\n'+await txt('src/cloud-compare.css')+'\n'+await txt('src/tour.css'), page=await txt('src/index.html');
 const symbol=await txt('src/emblem.svg');
-const license=(await txt('DATA-CREDITS.txt'))+'\n\n'+(await Promise.all(['three','fflate',...fonts.map(f=>f[1])].map(async id=>'== '+id+' ==\n\n'+await txt('node_modules/'+id+'/LICENSE')))).join('\n\n')+
+const license=`Neptun · https://github.com/ullrichc/neptun
+
+Für den eigenen Quellcode des Projekts gilt die Apache License 2.0.
+Für Bibliotheken, Schriften, Bilder und Daten Dritter gelten deren jeweilige Bedingungen.
+
+The project's original source code is licensed under the Apache License 2.0.
+Third-party libraries, fonts, images and data retain their respective terms.
+
+${await txt('LICENSE')}
+
+${await txt('DATA-CREDITS.txt')}
+
+`+(await Promise.all(['three','fflate',...fonts.map(f=>f[1])].map(async id=>'== '+id+' ==\n\n'+await txt('node_modules/'+id+'/LICENSE')))).join('\n\n')+
   '\n\n== geographiclib-geodesic ==\n\n'+await txt('node_modules/geographiclib-geodesic/LICENSE.txt');
 await writeFile('dist/lizenzen.txt',license);
 for(const offline of [false,true]){

@@ -112,6 +112,12 @@ Your browser stores notes locally. Websites, browser profiles and sometimes indi
 
 [Interaktionskonzept und unabhängige Prüfung · Interaction design and independent review](INTERAKTION.md)
 
+## Lizenz · License
+
+Für den [Quellcode auf GitHub](https://github.com/ullrichc/neptun) gilt die [Apache License 2.0](LICENSE). Für Bibliotheken, Schriften, Bilder und Daten Dritter gelten deren jeweilige Bedingungen. Siehe [Daten- und Bildnachweise](DATA-CREDITS.txt) und [Lizenztexte](dist/lizenzen.txt).
+
+The project's original [source code on GitHub](https://github.com/ullrichc/neptun) is licensed under the [Apache License 2.0](LICENSE). Third-party libraries, fonts, images and data retain their respective terms. See the [data and image credits](DATA-CREDITS.txt) and [licence texts](dist/lizenzen.txt).
+
 <a id="local-build"></a>
 
 ## Quellcode · Source
