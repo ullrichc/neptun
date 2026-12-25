@@ -1,0 +1,160 @@
+[
+  {
+    "start": "2018-09-10",
+    "stop": "2018-09-10",
+    "left": 180.0,
+    "aim": 210,
+    "params": [
+      19.75,
+      2.0,
+      10597,
+      1834,
+      4393,
+      941,
+      null,
+      null,
+      -6.5
+    ],
+    "file": "https://archive.stsci.edu/hlsps/nds-2018/hlsp_nds-2018_hst_wfc3-uvis_neptune-20180910ut020459_f467m_v1_global-diffmap.fits"
+  },
+  {
+    "start": "2018-11-05",
+    "stop": "2018-11-05",
+    "left": 360.0,
+    "aim": 310,
+    "params": [
+      20.36,
+      0.11,
+      10546,
+      395,
+      4109,
+      206,
+      288.7,
+      4.2,
+      -12.2
+    ],
+    "file": "https://archive.stsci.edu/hlsps/nds-2018/hlsp_nds-2018_hst_wfc3-uvis_neptune-20181105ut133727_f467m_v1_global-diffmap.fits"
+  },
+  {
+    "start": "2019-09-29",
+    "stop": "2019-09-29",
+    "left": 90.0,
+    "aim": 206.25,
+    "params": [
+      17.36,
+      0.08,
+      6285,
+      212,
+      3937,
+      56,
+      332.9,
+      2.7,
+      -14.2
+    ],
+    "file": "https://archive.stsci.edu/hlsps/nds-2018/hlsp_nds-2018_hst_wfc3-uvis_neptune-20190929ut120711_f467m_v1_global-diffmap.fits"
+  },
+  {
+    "start": "2020-01-07",
+    "stop": "2020-01-08",
+    "left": 360.0,
+    "aim": 247,
+    "params": [
+      16.44,
+      0.08,
+      6594,
+      114,
+      3709,
+      39,
+      333.5,
+      72.8,
+      -16.8
+    ],
+    "file": "https://archive.stsci.edu/hlsps/nds-2018/hlsp_nds-2018_hst_wfc3-uvis_neptune-20200107ut224424_f467m_v1_global-diffmap.fits"
+  },
+  {
+    "start": "2020-06-23",
+    "stop": "2020-06-23",
+    "left": 360.0,
+    "aim": 170,
+    "params": [
+      17.56,
+      0.07,
+      6656,
+      54,
+      4019,
+      28,
+      319.6,
+      34.8,
+      -18.7
+    ],
+    "file": "https://archive.stsci.edu/hlsps/nds-2018/hlsp_nds-2018_hst_wfc3-uvis_neptune-20200623ut054649_f467m_v1_global-diffmap.fits"
+  },
+  {
+    "start": "2020-08-19",
+    "stop": "2020-08-20",
+    "left": 180.0,
+    "aim": 181.5,
+    "params": [
+      17.48,
+      0.2,
+      6841,
+      139,
+      4048,
+      129,
+      328.6,
+      5.7,
+      -17.5
+    ],
+    "file": "https://archive.stsci.edu/hlsps/nds-2018/hlsp_nds-2018_hst_wfc3-uvis_neptune-20200820ut052041_f467m_v1_global-diffmap.fits"
+  },
+  {
+    "start": "2020-12-12",
+    "stop": "2020-12-12",
+    "left": 360.0,
+    "aim": 122.25,
+    "params": [
+      16.05,
+      0.07,
+      7031,
+      69,
+      3767,
+      55,
+      346.7,
+      0.7,
+      -16.6
+    ],
+    "file": "https://archive.stsci.edu/hlsps/nds-2018/hlsp_nds-2018_hst_wfc3-uvis_neptune-20201212ut193405_f467m_v1_global-diffmap.fits"
+  },
+  {
+    "start": "2021-09-07",
+    "stop": "2021-09-08",
+    "left": 270.0,
+    "aim": 167.25,
+    "params": [],
+    "file": "https://archive.stsci.edu/hlsps/nds-2018/hlsp_nds-2018_hst_wfc3-uvis_neptune-20210906ut234330_f467m_v1_global-diffmap.fits"
+  },
+  {
+    "start": "2022-01-05",
+    "stop": "2022-01-05",
+    "left": 270.0,
+    "aim": 201,
+    "params": [],
+    "file": "https://archive.stsci.edu/hlsps/nds-2018/hlsp_nds-2018_hst_wfc3-uvis_neptune-20220105ut095913_f467m_v1_global-diffmap.fits"
+  },
+  {
+    "start": "2022-05-28",
+    "stop": "2022-05-29",
+    "left": 360.0,
+    "aim": 75.5,
+    "params": [],
+    "file": "https://archive.stsci.edu/hlsps/nds-2018/hlsp_nds-2018_hst_wfc3-uvis_neptune-20220529ut013236_f467m_v1_global-diffmap.fits"
+  },
+  {
+    "start": "2022-09-19",
+    "stop": "2022-09-20",
+    "left": 360.0,
+    "aim": 75.5,
+    "params": [],
+    "file": "https://archive.stsci.edu/hlsps/nds-2018/hlsp_nds-2018_hst_wfc3-uvis_neptune-20220919ut181148_f467m_v1_global-diffmap.fits"
+  }
+]

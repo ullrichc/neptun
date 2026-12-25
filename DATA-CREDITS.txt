@@ -1,0 +1,44 @@
+Neptun · Neptune
+Daten und Bildnachweise · Data and image credits
+
+Sichtbares Licht · Visible light
+NASA/ESA HST · OPAL · WFC3/UVIS · F467M, F547M, F657N
+https://archive.stsci.edu/hlsp/opal · https://doi.org/10.17909/T9G593
+
+This work used data acquired from the NASA/ESA HST Space Telescope, associated with OPAL program (PI: Simon, GO13937), and archived by the Space Telescope Science Institute, which is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS 5-26555. All maps are available at http://dx.doi.org/10.17909/T9G593.
+
+Neptun · Neptune · HST/STIS 2003 · Erich Karkoschka
+Patrick Irwin, revised data v1.0.1 · https://doi.org/10.5281/zenodo.5837531
+Südpolarwelle · South Polar Wave · Chavez et al. (2023)
+https://doi.org/10.1016/j.icarus.2023.115604
+Großer Dunkler Fleck · Great Dark Spot · Voyager 2, NASA/JPL
+https://www.jpl.nasa.gov/images/pia02210-neptune/
+
+Die Simulation kombiniert Helligkeitsprofile und Beispiele heller Wolken
+aus verschiedenen Jahren. Sie ergänzt Lücken und berechnet die Bewegung.
+The simulation combines brightness profiles and examples of bright clouds
+from different years. It fills in gaps and models the motion.
+
+Farbnäherung · Colour approximation · Irwin et al. (2024), `2.2
+https://academic.oup.com/mnras/article/527/4/11521/7511973
+This research has made use of the SVO Filter Profile Service "Carlos Rodrigo", funded by MCIN/AEI/10.13039/501100011033/ through grant PID2023-146210NB-I00
+https://svo2.cab.inta-csic.es/theory/fps/
+CIE 2015 10° · Colour 0.4.7 · https://www.colour-science.org/
+ASTM G173-03 · extraterrestrial solar spectrum · pvlib
+https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.spectrum.get_reference_spectra.html
+
+
+== Geführte Tour · Guided tour ==
+Voyager 2. Original NASA / Jet Propulsion Laboratory images, 1989.
+PIA02210: Neptune · enhanced contrast · 14 August
+https://www.jpl.nasa.gov/images/pia02210-neptune/
+PIA00058: Neptune clouds showing vertical relief
+https://science.nasa.gov/photojournal/neptune-clouds-showing-vertical-relief/
+PIA14448: Triton's dark plume · 24 August · displayed with the annotated view below
+https://science.nasa.gov/photojournal/tritons-dark-plume/
+Hubble + Webb. NASA, ESA, CSA, STScI, Heidi Hammel (AURA), Henrik Melin
+(Northumbria University), Leigh Fletcher (University of Leicester), Stefanie Milam (NASA-GSFC).
+https://science.nasa.gov/missions/webb/nasas-webb-captures-neptunes-auroras-for-first-time/
+https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2025/03/STScI-01J3G1YA6FYB10NEKTAJ0XG4KZ.png?w=840&h=420&fit=clip
+The two pale discs in the size comparison are renders from the Neptune and Uranus simulations.
+Their displayed widths follow the ratio of equatorial diameters, 49528 / 51118.

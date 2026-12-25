@@ -1,0 +1,16 @@
+/* Measured and simulated views share a fixed camera and one responsive frame. */
+#ax-menu .ax-pair summary{cursor:pointer;list-style:none;align-items:center;font-size:14px}
+#ax-menu .ax-pair summary::-webkit-details-marker{display:none}
+#ax-menu .ax-pair summary:focus-visible{outline:2px solid var(--ice);outline-offset:2px}
+#ax-menu .ax-pair summary svg{flex-shrink:0;color:var(--ice)}
+#ax-menu .ax-pair[open] summary svg{transform:rotate(180deg)}
+#ax-menu .ax-pair[open] summary{color:var(--ice)}
+#ax-menu .ax-pictures{padding:7px 0 15px}
+#ax-menu .ax-pictures [role=group]{display:flex;gap:4px;padding:3px;border-radius:20px;background:#02091699;border:1px solid var(--bd);margin-bottom:10px}
+#ax-menu .ax-pictures [data-disc]{flex:1;min-height:34px;border-radius:20px;font-size:14px;font-weight:700;color:var(--quiet)}
+#ax-menu .ax-pictures [aria-pressed=true]{color:#091725;background:var(--ice)}
+#ax-menu .ax-pictures figure{margin:0}
+#ax-menu .ax-pictures img{display:block;width:100%;height:auto;background:#050a14;border-radius:12px}
+#ax-menu .ax-pictures figcaption{font-size:14px;line-height:1.47;margin:10px 0 0;text-wrap:pretty}
+#ax-menu .ax-pictures p{font-size:13px;margin:6px 0}
+#ax-menu .ax-pictures a{display:inline-block;padding:5px 0}

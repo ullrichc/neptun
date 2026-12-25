@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#04090f">
+  <meta name="description" content="Erkunde Neptun, seine Wolken, Ringe und 16 Monde im Freiflug. Die geführte Tour zeigt dir auch den Blick zur Erde.">
+  <title>Neptun</title>
+  <link rel="icon" href="{{ICON}}">
+  {{CSS}}
+</head>
+<body>
+  <div id="root" data-state="atlas" class="exploring">
+    <main id="world" aria-label="Blick ins Neptunsystem">
+      <canvas id="scene" aria-label="3D-Ansicht. Ziehe zum Umsehen. Mit dem Mausrad zoomst du."></canvas>
+      <canvas id="overlay" hidden aria-label="Größenvergleich"></canvas>
+      <canvas id="tracers" hidden aria-hidden="true"></canvas>
+    </main>
+    <section id="archive" aria-label="Forschungsarchiv" hidden></section>
+    <a hidden id="licenses" href="{{LICENSE}}" download="Lizenzen.txt">Lizenzen</a>
+    <div id="load"><div class="brand">{{MARK}}<strong>NEPTUN</strong></div><div class="rail"><b></b></div><p id="load-info">Neptun lädt …</p></div>
+    <noscript>Aktiviere JavaScript in deinem Browser, um die Simulation zu starten.</noscript>
+  </div>
+  {{JS}}
+</body>
+</html>

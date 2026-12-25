@@ -1,0 +1,30 @@
+/* Isolate the journal from the standalone reader's fixed article header. */
+#ice-journal nav{order:initial;flex-basis:auto;justify-content:start;max-width:none}
+#ice-journal header{backdrop-filter:none}
+#ice-journal footer{max-width:none}
+#ice-journal nav button{white-space:normal}
+#ice-journal .ij-scroll{scroll-behavior:auto}
+html:has(#ice-journal[open]){overflow:hidden}
+body:has(#ice-journal[open]) #detail{overflow:hidden}
+@media(max-width:1130px){
+  .top .actions{gap:7px}
+  .top{column-gap:9px}
+  .top #nav{gap:14px}
+}
+@media(min-width:816px) and (max-width:953px){
+  .top .actions #back{display:none}
+}
+@media(max-width:540px){
+  .top .actions{gap:6px}
+  .top .actions .journal-launch,.dialog-header .journal-launch{font-size:13px;padding:0 9px}
+  .top .actions .journal-launch svg,.dialog-header .journal-launch svg{display:none}
+  .top .brand{font-size:14px;letter-spacing:.08em}
+  .top .brand svg{height:30px}
+}
+@media(max-width:456px){
+  .top .actions #back{display:none}
+  .top #nav{gap:4px}
+  .top #nav button{font-size:clamp(.685rem,3.54vw,.88rem);padding-inline:0}
+  .dialog-header{gap:5px}
+  .dialog-header .kicker{font-size:.68rem}
+}

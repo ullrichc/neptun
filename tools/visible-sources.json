@@ -1,0 +1,192 @@
+{
+  "planet": "neptune",
+  "visits": {
+    "33": {
+      "guide": "neptune33.txt",
+      "page": "https://archive.stsci.edu/hlsp/opal/opal-neptune-cycle-33",
+      "files": {
+        "2026a_f467m": "hlsp_opal_hst_wfc3-uvis_neptune-2026a_f467m_v1_globalmap.fits",
+        "2026a_f547m": "hlsp_opal_hst_wfc3-uvis_neptune-2026a_f547m_v1_globalmap.fits",
+        "2026a_f657n": "hlsp_opal_hst_wfc3-uvis_neptune-2026a_f657n_v1_globalmap.fits",
+        "2026b_f467m": "hlsp_opal_hst_wfc3-uvis_neptune-2026b_f467m_v1_globalmap.fits",
+        "2026b_f547m": "hlsp_opal_hst_wfc3-uvis_neptune-2026b_f547m_v1_globalmap.fits",
+        "2026b_f657n": "hlsp_opal_hst_wfc3-uvis_neptune-2026b_f657n_v1_globalmap.fits"
+      }
+    },
+    "32": {
+      "guide": "neptune32.txt",
+      "page": "https://archive.stsci.edu/hlsp/opal/opal-neptune-cycle-32",
+      "files": {
+        "2025b_f467m": "hlsp_opal_hst_wfc3-uvis_neptune-2025b_f467m_v1_globalmap.fits",
+        "2025b_f547m": "hlsp_opal_hst_wfc3-uvis_neptune-2025b_f547m_v1_globalmap.fits",
+        "2025b_f657n": "hlsp_opal_hst_wfc3-uvis_neptune-2025b_f657n_v1_globalmap.fits"
+      }
+    },
+    "31": {
+      "guide": "neptune31.txt",
+      "page": "https://archive.stsci.edu/hlsp/opal/opal-neptune-cycle-31",
+      "files": {
+        "2025a_f467m": "hlsp_opal_hst_wfc3-uvis_neptune-2025a_f467m_v1_globalmap.fits",
+        "2025a_f547m": "hlsp_opal_hst_wfc3-uvis_neptune-2025a_f547m_v1_globalmap.fits",
+        "2025a_f657n": "hlsp_opal_hst_wfc3-uvis_neptune-2025a_f657n_v1_globalmap.fits"
+      }
+    },
+    "26": {
+      "guide": "neptune26.txt",
+      "page": "https://archive.stsci.edu/hlsp/opal/opal-neptune-cycle-26",
+      "files": {
+        "2019a_f467m": "hlsp_opal_hst_wfc3-uvis_neptune-2019a_f467m_v1_globalmap.fits",
+        "2019a_f547m": "hlsp_opal_hst_wfc3-uvis_neptune-2019a_f547m_v1_globalmap.fits",
+        "2019a_f657n": "hlsp_opal_hst_wfc3-uvis_neptune-2019a_f657n_v1_globalmap.fits"
+      }
+    },
+    "25": {
+      "guide": "neptune25.txt",
+      "page": "https://archive.stsci.edu/hlsp/opal/opal-neptune-cycle-25",
+      "files": {
+        "2018a_f467m": "hlsp_opal_hst_wfc3-uvis_neptune-2018a_f467m_v1_globalmap.fits",
+        "2018a_f547m": "hlsp_opal_hst_wfc3-uvis_neptune-2018a_f547m_v1_globalmap.fits",
+        "2018a_f657n": "hlsp_opal_hst_wfc3-uvis_neptune-2018a_f657n_v1_globalmap.fits"
+      }
+    },
+    "22": {
+      "guide": "neptune22.txt",
+      "page": "https://archive.stsci.edu/hlsp/opal/opal-neptune-cycle-22",
+      "files": {
+        "2015a_f467m": "hlsp_opal_hst_wfc3-uvis_neptune-2015a_f467m_v1_globalmap.fits",
+        "2015a_f547m": "hlsp_opal_hst_wfc3-uvis_neptune-2015a_f547m_v1_globalmap.fits",
+        "2015a_f657n": "hlsp_opal_hst_wfc3-uvis_neptune-2015a_f657n_v1_globalmap.fits"
+      }
+    }
+  },
+  "inputs": {
+    "neptune33.txt": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle33/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2026_all_v1_readme.txt",
+      "sha256": "f97b4f9f57c8363419c7f59076ad6050341a2fdb21241420dbd3b9b495dd6101"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2026a_f467m_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle33/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2026a_f467m_v1_globalmap.fits",
+      "sha256": "ab81fe3510c351691b632cc1979c0f16dd2aa8f692ad98b9e2a2ba31b29789a5"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2026a_f547m_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle33/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2026a_f547m_v1_globalmap.fits",
+      "sha256": "aa856b3833b0b3cdd1ba7e474c1c55eec6b28b57d65537141cd5e0be09a414a2"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2026a_f657n_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle33/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2026a_f657n_v1_globalmap.fits",
+      "sha256": "a23dada9000bba139139bb141c033d7ced1d275dbc1930377759e214ef296418"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2026b_f467m_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle33/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2026b_f467m_v1_globalmap.fits",
+      "sha256": "769b481a8b8c50abd1269e129ab8c51120df0e5a235327f4c357eaa954f610bb"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2026b_f547m_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle33/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2026b_f547m_v1_globalmap.fits",
+      "sha256": "895274203e15740c82df9efa9dbeab563729761c40ad1adf27fc109ad94470de"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2026b_f657n_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle33/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2026b_f657n_v1_globalmap.fits",
+      "sha256": "c3084a9862eb1c77be9d23883c87129bb76a0bd2a034b87115584f0f957542e8"
+    },
+    "neptune32.txt": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle32/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2025b_all_v1_readme.txt",
+      "sha256": "cfc2649e0242672fe6c78deba174b7572babb6a93ad7b45ec8956fb6c7c08859"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2025b_f467m_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle32/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2025b_f467m_v1_globalmap.fits",
+      "sha256": "07bae2ebf6f6121911a9051c6fba024588c6dea990f14bdf702d38f4f2b035ba"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2025b_f547m_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle32/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2025b_f547m_v1_globalmap.fits",
+      "sha256": "9b1460603fda80035225123012e692365bfd35d1c13a8466ce1c16ad7587c33e"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2025b_f657n_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle32/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2025b_f657n_v1_globalmap.fits",
+      "sha256": "4c1dfb25262b3f59a258a4b63bdd8f361ab940384d21f2bed036b63c30ae49fd"
+    },
+    "neptune31.txt": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle31/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2025a_all_v1_readme.txt",
+      "sha256": "49597229bd8569f7dfd9849310b9291dbf616e2b6561efd86ac5710b7d3ef4cf"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2025a_f467m_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle31/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2025a_f467m_v1_globalmap.fits",
+      "sha256": "b7999eac128b96f8963fc51b45d6161b54116ce3a581bdefc2426b24ff166977"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2025a_f547m_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle31/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2025a_f547m_v1_globalmap.fits",
+      "sha256": "54ab2f999bd1a00fea8ab6b3a2e1d0605a5afec1ef19b2b01183dce1656cbfd5"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2025a_f657n_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/missions/hlsp/opal/cycle31/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2025a_f657n_v1_globalmap.fits",
+      "sha256": "020bbb4da58143670e7682f77e54f508808ceadb2071c364dc41b2ee04e79122"
+    },
+    "neptune26.txt": {
+      "url": "https://archive.stsci.edu/hlsps/opal/cycle26/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2019_all_v2_readme.txt",
+      "sha256": "f8031eaef4b0d7da80f6b9ae2433d3208cc229189a9a718742c0bf17c5bae4d5"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2019a_f467m_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/hlsps/opal/cycle26/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2019a_f467m_v1_globalmap.fits",
+      "sha256": "f5f6d55971b074e5490af9321e5b2cb814971dffb2b61c742ae7f79dde366245"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2019a_f547m_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/hlsps/opal/cycle26/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2019a_f547m_v1_globalmap.fits",
+      "sha256": "9637b70b1860c24728f48298108fe6cdf9297eb82dd8c463ccbc7adfb2587870"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2019a_f657n_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/hlsps/opal/cycle26/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2019a_f657n_v1_globalmap.fits",
+      "sha256": "693076b3ad871c843e66bc9522de628285d95861a90c29eb9bf2f2c7dcb81881"
+    },
+    "neptune25.txt": {
+      "url": "https://archive.stsci.edu/hlsps/opal/cycle25/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2018_all_v2_readme.txt",
+      "sha256": "685f69511f96c5854634cab0c8beda8907c8a8b33f351a6541460433770210bc"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2018a_f467m_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/hlsps/opal/cycle25/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2018a_f467m_v1_globalmap.fits",
+      "sha256": "f544f107590f93bdf86c516ff05904e44a7e16d4d6cf164da4d8063a7e069f55"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2018a_f547m_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/hlsps/opal/cycle25/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2018a_f547m_v1_globalmap.fits",
+      "sha256": "4b251f84d3769c6bce898d577bc2d8fd8ecb0395b46ff9e4f1aaeb300e0c76c2"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2018a_f657n_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/hlsps/opal/cycle25/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2018a_f657n_v1_globalmap.fits",
+      "sha256": "a5a5b17b122b5dad0fc76891c79eb81e09bd398adbc837c61c9d8191e69691d8"
+    },
+    "neptune22.txt": {
+      "url": "https://archive.stsci.edu/hlsps/opal/cycle22/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2015_all_v2_readme.txt",
+      "sha256": "cf7f2f472d238f03ac4855a2fd7c7baf2fe82f499cb4ef7eef3fdd706e73c8d5"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2015a_f467m_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/hlsps/opal/cycle22/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2015a_f467m_v1_globalmap.fits",
+      "sha256": "92e9a41dc597e237cfb6e94bf558995c9eeb79566d4250b690d6a39bafc88676"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2015a_f547m_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/hlsps/opal/cycle22/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2015a_f547m_v1_globalmap.fits",
+      "sha256": "0cb0a3f99ecde5d59f49a8e21a07de392e0ccdc7f1a4957a7b5c36c46b986331"
+    },
+    "hlsp_opal_hst_wfc3-uvis_neptune-2015a_f657n_v1_globalmap.fits": {
+      "url": "https://archive.stsci.edu/hlsps/opal/cycle22/neptune/hlsp_opal_hst_wfc3-uvis_neptune-2015a_f657n_v1_globalmap.fits",
+      "sha256": "4d5549ad9b627b3fe839075dffa5d3dc53159577712a3064763883872149116c"
+    },
+    "F467M.dat": {
+      "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=HST/WFC3_UVIS1.F467M",
+      "sha256": "f7138e16b4da816ce29c1fc5b4cfc717ed4712497d3a08eb9c6910b7ac0c7cb4"
+    },
+    "F547M.dat": {
+      "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=HST/WFC3_UVIS1.F547M",
+      "sha256": "49c30231cfe0ac9746c4e2d98b80191dd10a78fe829192c538a3bbf0036b3d87"
+    },
+    "F657N.dat": {
+      "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=HST/WFC3_UVIS1.F657N",
+      "sha256": "baaabc7cefd154a4747c120ced4af9d3a0c3a5dfb8c49a0d079defce1a9678f7"
+    },
+    "neptune-stis.zip": {
+      "url": "https://zenodo.org/api/records/5837531/files/patrickirwin/Karkoschka-Neptune-HST-STIS-v1.0.1.zip/content",
+      "sha256": "4695f72585319b9f8cd8c839a7fe531bc76749732b3e9e477b9eed8d108b5afa"
+    },
+    "ASTMG173.csv": {
+      "url": "https://raw.githubusercontent.com/pvlib/pvlib-python/main/pvlib/data/ASTMG173.csv",
+      "sha256": "91964ac23c0ec82dbbda4a7f160a5f5faf551dfe18ffae7e2446d74b57ee7859"
+    }
+  }
+}
